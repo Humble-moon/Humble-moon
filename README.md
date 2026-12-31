@@ -49,11 +49,15 @@
 ### 🚀 项目
 
 **[IRON MIND · AI 健身私教](https://github.com/Humble-moon/gakki-ai-fitness)**  
-多 Agent 协作生成训练计划，知识问答带来源引用，伤病相关推理走图谱。安全审查与生成链路分开，LangGraph 编排，SSE 流式输出。
+多 Agent 协作生成训练计划，知识问答带来源引用，伤病相关推理走图谱。安全审查与生成链路分开，LangGraph 编排，SSE 流式输出。饮食与训练执行两条闭环同一套治理：营养服务端重算、中断可续练；移动优先改造，常见食物参考卡真实照片可点击放大、逐张许可署名。
 
 `Python` · `LangGraph` · `FastAPI` · `Neo4j` · `PostgreSQL` · `Redis` · `Docker`
 
 <img src="https://raw.githubusercontent.com/Humble-moon/gakki-ai-fitness/master/docs/screenshots/overview.png" alt="IRON MIND 界面" width="560" />
+
+<img src="https://raw.githubusercontent.com/Humble-moon/gakki-ai-fitness/master/docs/screenshots/food-ref-lightbox.png" alt="常见食物营养参考与点击放大灯箱" width="560" />
+
+<img src="https://raw.githubusercontent.com/Humble-moon/gakki-ai-fitness/master/docs/screenshots/mobile.png" alt="移动端训练工作台" width="300" />
 
 <br />
 
